@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chính sách quyền riêng tư — XSMT Live</title>
-  <meta name="description" content="Chính sách quyền riêng tư của ứng dụng XSMT Live (kết quả xổ số miền Trung): dữ liệu thu thập, quảng cáo Google AdMob, thông báo, gói VIP và quyền của bạn.">
+  <title>Chính sách quyền riêng tư — Xổ Số Live</title>
+  <meta name="description" content="Chính sách quyền riêng tư của ứng dụng Xổ Số Live (trước đây là XSMT Live; kết quả xổ số miền Trung và miền Nam): dữ liệu thu thập, quảng cáo Google AdMob, thông báo, gói VIP và quyền của bạn.">
   <style>
     :root {
       --nen: #fff8f5;
@@ -64,13 +64,13 @@
 <header>
   <div class="khung">
     <h1>Chính sách quyền riêng tư</h1>
-    <p>Ứng dụng XSMT Live — kết quả xổ số miền Trung · Cập nhật lần cuối: 05/11/2026</p>
+    <p>Ứng dụng Xổ Số Live (trước đây là XSMT Live) — kết quả xổ số miền Trung và miền Nam · Cập nhật lần cuối: 09/12/2026</p>
   </div>
 </header>
 <main>
   <div class="the">
     <h2>1. Đơn vị chịu trách nhiệm</h2>
-    <p>Ứng dụng XSMT Live do <b>DANG KHANH HA</b> phát triển và vận hành ("chúng tôi"). Liên hệ về dữ liệu cá nhân:
+    <p>Ứng dụng Xổ Số Live do <b>DANG KHANH HA</b> phát triển và vận hành ("chúng tôi"). Liên hệ về dữ liệu cá nhân:
     <a href="mailto:shinhagun1@gmail.com">shinhagun1@gmail.com</a>.</p>
     <p>Chính sách này giải thích dữ liệu nào được thu thập khi bạn dùng ứng dụng, dùng để làm gì và quyền của bạn theo
     pháp luật Việt Nam về bảo vệ dữ liệu cá nhân (Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 và các văn bản hướng dẫn).</p>
@@ -83,6 +83,18 @@
       kiểm tra ứng dụng/thiết bị chính hãng (Firebase App Check — Play Integrity, App Attest/DeviceCheck) và cấu hình tải
       từ máy chủ (Firebase Remote Config).</li>
       <li><b>Số vé bạn dò</b>: 10 vé dò gần nhất (số vé, ngày, đài) chỉ lưu trên máy để bạn dò lại nhanh; không gửi lên máy chủ. Bạn xóa được ngay tại màn Dò vé.</li>
+      <li><b>Ví vé</b>: các vé bạn lưu (số vé, đài, ngày quay, số tờ, ghi chú, đã lĩnh thưởng hay chưa) lưu trên máy.
+      Ứng dụng dò vé ngay trên máy. <b>Sao lưu Ví vé (gói VIP, chỉ khi bạn đăng nhập Google hoặc Apple)</b>: ví (kể cả
+      ghi chú, thời điểm sửa và danh sách mã vé đã xóa trong 180 ngày) được lưu thêm trong tài khoản của bạn trên máy chủ
+      (Cloud Firestore) để không mất vé khi đổi máy; chỉ tài khoản của bạn đọc được. Không VIP hoặc dùng tài khoản ẩn danh
+      thì ví không được gửi lên máy chủ. Trên iPhone, một bản rút gọn của ví (số vé, đài, ngày quay, số
+      tờ; không có ghi chú) được lưu trong vùng dữ liệu dùng chung giữa ứng dụng và các tiện ích của chính ứng dụng
+      (App Group) để tiện ích thông báo, tiện ích màn hình chính và Live Activity dò vé ngay trên máy; với gói VIP còn
+      có thêm bản tóm tắt (đang có gói VIP và hạn gói, số vé trúng chờ lĩnh, tổng tiền trước thuế, hạn lĩnh gần nhất).
+      Widget "Ví vé" và dòng "Vé của bạn" trên Live Activity cho thấy tình trạng vé (có giải / chưa trúng) theo đài,
+      không hiện số vé; trên màn hình khoá không hiện số tiền. Nhắc hạn lĩnh thưởng là thông báo hẹn giờ do ứng dụng đặt
+      trên máy, không qua máy chủ. Bạn xóa từng vé trong Ví vé hoặc xóa tất cả bằng "Xóa dữ liệu của tôi".</li>
+      <li><b>Miền đang xem</b> (Miền Trung / Miền Nam): chỉ lưu trên máy.</li>
       <li><b>Theo dõi trên màn hình khoá (iPhone, chỉ khi bạn bật)</b>: mã thiết bị (Firebase Cloud Messaging) và mã Live
       Activity của máy được lưu trên máy chủ để cập nhật số đang quay lên màn hình khoá / Dynamic Island. Tính năng này
       mặc định tắt; mã bị xóa khi bạn tắt tính năng, xóa dữ liệu, hoặc tự hết hạn sau 30 ngày không mở ứng dụng.</li>
@@ -94,9 +106,11 @@
       mở, thao tác như chia sẻ ảnh, loại thiết bị, phiên bản hệ điều hành, khu vực ước lượng từ địa chỉ IP, thông tin lỗi.
       Ứng dụng hỏi ý kiến bạn ở lần mở đầu tiên và không thu thập nếu bạn không đồng ý. Đổi lựa chọn tại
       <i>tab Cá nhân → Quyền riêng tư</i>.</li>
-      <li><b>Thông báo (chỉ khi bạn bật)</b>: mã thiết bị (Firebase Cloud Messaging) để gửi thông báo kết quả của các tỉnh bạn chọn (lúc bắt đầu quay và khi có đủ kết quả), và — nếu bạn dùng gói VIP và bật "Báo khi số
+      <li><b>Thông báo (chỉ khi bạn bật)</b>: mã thiết bị (Firebase Cloud Messaging) để gửi thông báo kết quả của các tỉnh bạn chọn ở cả 2 miền (lúc bắt đầu quay — với miền Nam tắt riêng được — và khi có đủ kết quả), và — nếu bạn dùng gói VIP và bật "Báo khi số
       yêu thích về" — thông báo khi số yêu thích của bạn về (mỗi ngày tối đa 1 thông báo cho mỗi số). Máy đăng ký nhận
-      theo nhóm tỉnh / nhóm số; danh sách tỉnh và số yêu thích chỉ được lưu trên máy. Ứng dụng
+      theo nhóm tỉnh / nhóm số; danh sách tỉnh và số yêu thích chỉ được lưu trên máy. Thông báo đủ kết quả mang kết quả của
+      các đài trong ngày (giống nhau cho mọi người nhận); máy của bạn tự dò các vé trong Ví vé và thêm một dòng vào thông
+      báo — vé của bạn không được gửi đi. Ứng dụng
       không tạo mã này cho tới khi bạn bật thông báo; khi bạn tắt, mã bị hủy.</li>
       <li><b>Quảng cáo</b> (Google AdMob, bản miễn phí): ứng dụng chỉ yêu cầu quảng cáo <b>không cá nhân hóa</b> (không
       dựa trên sở thích hay lịch sử của bạn). AdMob vẫn có thể dùng mã quảng cáo của thiết bị và địa chỉ IP để hiển thị,
@@ -111,7 +125,7 @@
 
     <h2>3. Mục đích sử dụng</h2>
     <ul>
-      <li>Cung cấp kết quả xổ số theo ngày và theo tỉnh, lịch sử, thống kê và dò vé; giữ gói VIP và số yêu thích của bạn.</li>
+      <li>Cung cấp kết quả xổ số miền Trung và miền Nam theo ngày và theo tỉnh, lịch sử, thống kê, dò vé và Ví vé (tự dò vé đã lưu, nhắc hạn lĩnh thưởng); giữ gói VIP và số yêu thích của bạn.</li>
       <li>Gửi thông báo bạn đã bật.</li>
       <li>Phát hiện, sửa lỗi và cải thiện ứng dụng (dữ liệu sử dụng và báo lỗi, chỉ khi bạn đồng ý).</li>
       <li>Hiển thị quảng cáo không cá nhân hóa cho người dùng bản miễn phí.</li>
@@ -136,7 +150,7 @@
     lý, và khiếu nại theo pháp luật về bảo vệ dữ liệu cá nhân.</p>
     <ul>
       <li><b>Xóa ngay trong ứng dụng</b>: <i>tab Cá nhân → Thông tin hỗ trợ → Xóa dữ liệu của tôi</i> — xóa tài
-      khoản, trạng thái gói VIP gắn với tài khoản, số yêu thích, các tỉnh nhận thông báo, vé dò gần đây, lựa chọn quyền
+      khoản, trạng thái gói VIP gắn với tài khoản, số yêu thích, các tỉnh nhận thông báo, vé dò gần đây, Ví vé (kể cả bản sao lưu trên tài khoản, bản rút gọn cho các tiện ích và các lời nhắc đã hẹn), lựa chọn quyền
       riêng tư và hủy đăng ký nhận thông báo của bạn trên máy chủ và trên máy. Gói VIP đã mua vẫn thuộc tài khoản App Store / Google Play của bạn:
       dùng "Khôi phục giao dịch" để dùng tiếp.</li>
       <li><b>Tắt thông báo</b>: <i>tab Cá nhân → Thông báo</i>; khi tắt, mã thông báo của máy bị hủy.</li>
@@ -157,9 +171,9 @@
 
     <h2 id="lien-he">9. Liên hệ và hỗ trợ</h2>
     <p>Nếu bạn có câu hỏi về ứng dụng hoặc về chính sách này, xin gửi thư tới: <a href="mailto:shinhagun1@gmail.com">shinhagun1@gmail.com</a>.</p>
-    <p class="phu">Xem thêm: <a href="https://shinhagun.github.io/terms_xsmtlive.html">Điều khoản sử dụng XSMT Live</a></p>
+    <p class="phu">Xem thêm: <a href="https://shinhagun.github.io/terms_xsmtlive.html">Điều khoản sử dụng Xổ Số Live</a></p>
   </div>
 </main>
-<footer>© 2026 XSMT Live</footer>
+<footer>© 2026 Xổ Số Live</footer>
 </body>
 </html>
